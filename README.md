@@ -8,7 +8,6 @@
 ![Status - Completed](https://img.shields.io/badge/Status-Completed-success?style=flat)
 
 > **Author:** Shrey Painuli (M25EET007)  
-> **Course:** Microsystems Fabrication Technology  
 > **Course Instructor:** Prof. Mahesh Kumar  
 > **Department:** Department of Electrical Engineering, Indian Institute of Technology (IIT) Jodhpur  
 
