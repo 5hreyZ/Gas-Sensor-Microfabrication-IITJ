@@ -114,10 +114,6 @@ Three calibrated **Mass Flow Controllers (MFCs)** independently meter carrier ga
 ### Complex AC Impedance Interrogation & Multi-Cycle Endurance
 To overcome DC limitations (baseline drift, humidity sensitivity, and poor selectivity), complex AC impedance `Z(ω) = Z' + jZ''` was swept from `10 Hz` to `1 MHz` (`V_ac = 100 mV`), modeling the polycrystalline film as bulk grain resistance **R<sub>g</sub>** in series with a parallel grain-boundary network **(R<sub>gb</sub> ‖ C<sub>gb</sub>)**. Analyte chemisorption selectively modulates R<sub>gb</sub> and C<sub>gb</sub>, shifting relaxation frequency ω<sub>max</sub> = 1 / (R<sub>gb</sub>C<sub>gb</sub>) and providing multi-frequency feature vectors for gas mixture discrimination.
 
-<p align="center">
-  <img src="assets/fig6_impedance_cycling_plot.jpg" alt="Recorded multi-cycle complex impedance magnitude dataset" width="680"/><br/>
-  <em>Live recorded multi-cycle impedance magnitude (|Z|) plot across 20+ consecutive gas injection and zero-air purge cycles showing crisp reversibility and baseline stability</em>
-</p>
 
 ---
 
